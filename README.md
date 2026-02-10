@@ -1,107 +1,95 @@
-# 👋 Hi, I'm Mohit Kalal
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0099ff&height=180&section=header&text=MOHIT%20KALAL&fontSize=70&fontAlign=50&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack&descAlign=50&descAlignY=65&animation=fadeIn" width="100%" />
+</div>
 
-🚀 **Full-Stack MERN Developer**  
-📍 Udaipur, Rajasthan, India  
-
-I’m a motivated and detail-oriented **Full-Stack Developer** with hands-on experience in building
-**production-ready web applications** using modern technologies.
-I enjoy creating clean UIs, scalable backends, and real-world products like **Netflix-style platforms**.
-
----
-
-## 🧠 About Me
-
-- 🎓 **MCA (IT)** – Bharati Vidyapeeth Deemed University, Pune (2025–2027)
-- 💼 **React.js Developer Intern** @ WebSenor, Udaipur
-- 🔥 Strong in **React, Next.js, TypeScript, Node.js, Express, MongoDB**
-- 🎯 Focused on **UI/UX, API integration, authentication & deployment**
-- 🌱 Always learning modern web technologies
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=1D74F2&center=true&vCenter=true&width=500&lines=💻+Full+Stack+Developer;🚀+MERN+Stack+Enthusiast;⚡+Building+Scalable+Web+Apps;🎯+Passionate+About+Clean+UI+and+Logic" />
+  </a>
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+### 👨‍💻 About Me
 
-### 💻 Frontend
-- React.js, Next.js  
-- JavaScript, TypeScript  
-- Tailwind CSS, HTML, CSS, Bootstrap  
+I am **Mohit Kalal**, a passionate Full-Stack Developer from **Udaipur, Rajasthan**.
 
-### 🧩 Backend
-- Node.js, Express.js  
-- MongoDB (Mongoose)  
-- JWT Authentication  
-
-### ⚙️ Tools
-- Git & GitHub  
-- VS Code, Postman  
-- Vercel, Render  
+- 🎓 MCA Student (Information Technology)
+- 💻 MERN Stack Developer
+- 🔥 Strong in UI + Backend Logic
+- 🚀 Love building scalable applications
 
 ---
 
-## 🚀 Featured Projects
+### 💼 Work Experience
 
-### 🎬 Netflix Clone – MERN Stack
-A Netflix-style streaming web application with real OTT features.
+**React.js Developer Intern – WebSenor, Udaipur**
 
-- Hero banner & horizontal movie rows  
-- JWT authentication & protected routes  
-- **My List** and **Continue Watching** features  
-- Full-screen video playback  
-- Dynamic data from MongoDB  
-- Deployed on **Vercel (Frontend)** & **Render (Backend)**  
-
-🔗 **GitHub:** https://github.com/mohitkalal01/my-netflix  
+- Developed frontend for travel agent portal (Zodyss)
+- Built secure authentication & UI workflows
+- Collaborated in full-stack team environment
 
 ---
 
-### ✅ Full-Stack Todo Application (MERN)
-A secure and responsive Todo application.
+### 🚀 Tech Stack
 
-- JWT authentication  
-- User-specific todos with full CRUD operations  
-- Protected routes  
-- Responsive UI with Tailwind CSS  
-- Deployed on Vercel & Render  
+<div align="center">
 
-🔗 **Live:** https://mohit-todoapp.vercel.app/  
-🔗 **GitHub:** https://github.com/mohitkalal01/fullstack-todo  
+| Frontend | Backend | Database | Tools |
+|----------|----------|------------|-----------|
+| React.js | Node.js | MongoDB | Git |
+| Next.js | Express.js | Mongoose | GitHub |
+| TypeScript | REST APIs | | VS Code |
+| Tailwind CSS | JWT Auth | | Postman |
 
----
-
-### 🌐 Personal Portfolio Website
-- Fully responsive personal portfolio  
-- Smooth scrolling & interactive navigation  
-- Mobile-first design  
-
-🔗 **GitHub:** (add link if available)
+</div>
 
 ---
 
-## 💼 Experience
+### 🏆 Projects
 
-### **React.js Developer Intern — WebSenor, Udaipur**
-*Jan 2025 – Jun 2025*
+#### ✅ Full Stack Todo App
+- Secure authentication with JWT
+- User specific CRUD operations
+- Deployed using Vercel + Render
 
-- Developed frontend for a travel management system (Zodyss – Travel Agent Portal)
-- Built user-friendly interfaces to improve workflow
-- Integrated core features with backend APIs
-- Worked on secure authentication and data handling
+#### 🎬 Netflix Clone
+- Movie & TV streaming UI
+- Continue Watching feature
+- Authentication & video playback
 
----
-
-## 📜 Certifications
-
-- 🟨 **JavaScript Projects** – Great Learning  
-- 🟦 **Developer & Technology Job Simulation** – Accenture UK  
-
----
-
-## 📫 Connect With Me
-
-- 📧 Email: **kalalmohit003@gmail.com**
-- 💻 GitHub: https://github.com/mohitkalal01
-- 💼 LinkedIn: *(add your LinkedIn link)*
+#### 🌐 Portfolio Website
+- Fully responsive personal portfolio
+- Smooth animations & mobile-first UI
 
 ---
 
-⭐ If you like my work, feel free to explore my repositories and give a star!
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+
+</div>
+
+---
+
+### 🔗 Connect With Me
+
+<div align="center">
+
+<a href="mailto:kalalmohit003@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+</div>
